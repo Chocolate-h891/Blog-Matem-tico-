@@ -9,7 +9,7 @@ const publicaciones = [
   {
     id: "02f",
     titulo: "Factorización I",
-    archivo: "entradas/Factorizacion 1.js",
+    archivo: "entradas/Factorizacion1.js",
     fecha: "2026-10-15",
     resumen: "Factorización y sus algoritmos de resolución."
   },
