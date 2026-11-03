@@ -43,7 +43,7 @@ contenidoEntrada = `
 
     <h4>Ejemplo</h4>
     <p>12a<sup>3</sup>b<sup>2</sup> - 18a<sup>2</sup>b<sup>4</sup> + 24a<sup>4</sup>b<sup>3</sup> =
-     6a<sup>2</sup>b<sup>2</sup>(2a-3b<sup>2</sup>+4a<sup>2</sup>b)</p>
+     <strong>6a<sup>2</sup>b<sup>2</sup>(2a-3b<sup>2</sup>+4a<sup>2</sup>b)</strong></p>
     
     <h4>Comprobación</h4>
     <p>6a<sup>2</sup>b<sup>2</sup>(2a - 3b<sup>2</sup> + 4a<sup>2</sup>b) = 6a<sup>2</sup>b<sup>2</sup>(2a) - 6a<sup>2</sup>b<sup>2</sup>(3b<sup>2</sup>) + 6a<sup>2</sup>b<sup>2</sup>(4a<sup>2</sup>b) = 
@@ -59,7 +59,7 @@ contenidoEntrada = `
     <h4>Ejemplo</h4>
     <p>9x<sup>4</sup> - 30x<sup>2</sup>y<sup>3</sup> + 25y<sup>6</sup> = 
     (3x<sup>2</sup>)<sup>2</sup> - 2(3x<sup>2</sup>)(5y<sup>3</sup>) + (5y<sup>3</sup>)<sup>2</sup> = 
-    (3x<sup>2</sup> - 5y<sup>3</sup>)<sup>2</sup></p>
+    <strong>(3x<sup>2</sup> - 5y<sup>3</sup>)<sup>2</sup></strong></p>
 
     <h4>Comprobación</h4>
     <p>(3x<sup>2</sup> - 5y<sup>3</sup>)<sup>2</sup> = (3x<sup>2</sup>)<sup>2</sup> - 2(3x<sup>2</sup>)(5y<sup>3</sup>) + (5y<sup>3</sup>)<sup>2</sup> = 
@@ -73,7 +73,7 @@ contenidoEntrada = `
     <p>a<sup>2</sup> - b<sup>2</sup> = (a - b)(a + b)</p>
 
     <h4>Ejemplo</h4>
-    <p>16x<sup>6</sup>- 81y<sup>4</sup> = (4x<sup>3</sup>)<sup>2</sup> - (9y<sup>2</sup>)<sup>2</sup> = (4x<sup>3</sup> - 9y<sup>2</sup>)(4x<sup>3</sup> + 9y<sup>2</sup>)</p>
+    <p>16x<sup>6</sup>- 81y<sup>4</sup> = (4x<sup>3</sup>)<sup>2</sup> - (9y<sup>2</sup>)<sup>2</sup> = <strong>(4x<sup>3</sup> - 9y<sup>2</sup>)(4x<sup>3</sup> + 9y<sup>2</sup>)</strong></p>
 
     <h4>Comprobación</h4>
     <p>(4x<sup>3</sup>- 9y<sup>2</sup>)(4x<sup>3</sup>+ 9y<sup>2</sup>) = (4x<sup>3</sup>)<sup>2</sup>- (9y<sup>2</sup>)<sup>2</sup>= 16x<sup>6</sup>- 81y<sup>4</sup></p>

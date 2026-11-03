@@ -29,7 +29,7 @@ contenidoEntrada = `
     <p>4x - 2x = 16 - 6</p>
     <p>2x = 10</p>
     <p>x = 10/2</p>
-    <p>x = 5</p>
+    <p><strong>x = 5</strong></p>
 
     <h4>Comprobación</h4>
     
@@ -48,7 +48,7 @@ contenidoEntrada = `
     <p>4x + 8 - 3x + 3 = 24</p>
     <p>x + 11 = 24</p>
     <p>x = 24 - 11</p>
-    <p>x = 13</p>
+    <p><strong>x = 13</strong></p>
 
     <h4>Comprobación</h4>
     
@@ -67,7 +67,7 @@ contenidoEntrada = `
     <p>10x - 10 = 18</p>
     <p>10x = 18 + 10</p>
     <p>10x = 28</p>
-    <p>x = 2.8</p>
+    <p><strong>x = 2.8</strong></p>
 
     <h4>Comprobación</h4>
     
@@ -85,7 +85,7 @@ contenidoEntrada = `
     <p>2ax + 6 = ax + 5a - 1</p>
     <p>2ax - ax = 5a - 1 - 6</p>
     <p>ax = 5a - 7</p>
-    <p>x = (5a - 7)/a</p>
+    <p><strong>x = (5a - 7)/a</strong></p>
 
     <h4>Comprobación</h4>
     
@@ -116,10 +116,13 @@ contenidoEntrada = `
     <p>1/12 + 1/12 = 1/x</p>
     <p>3/12 = 1/x</p>
     <p>1/4 = 1/x</p>
-    <p>x = 4 horas</p>
+    <p><strong>x = 4 horas<strong></p>
 
     <h4>5. Validación contra el Enunciado</h4>
+    
     <p>En 4 horas:Ana habrá revisado: 4 x 1/6 = 4/6 = 2/3</p>
     <p>En 4 horas:Carlos habrá revisado: 4 x 1/12 = 4/12 = 1/3</p>
     <p>En 4 horas: Ambos habran revisado: 2/3 + 1/3 = 3/3 = 1</p>
+
+
 </section>`

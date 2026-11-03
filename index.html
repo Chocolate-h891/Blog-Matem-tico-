@@ -17,6 +17,7 @@
             background-position: center;
             background-repeat: no-repeat;
             background-attachment: fixed;
+            animation: aparecer 3s ease forwards; /*forwards es para que se mantenga visible */
         }
 
         h1 {
@@ -24,6 +25,7 @@
             cursor: pointer;
             border-bottom: 2px solid #93ccef;
             padding-bottom: 5px;
+
         }
 
         .subtitulo {
@@ -70,6 +72,7 @@
         #lista-entradas a:hover {
             color: #acead3;
             text-decoration: underline;
+            
         }
 
         .fecha-post {
@@ -111,6 +114,16 @@
 
         .cambio-color {
             color: #a9b7fc;
+        }
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
     </style>
 </head>

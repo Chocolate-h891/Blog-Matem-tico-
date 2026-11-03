@@ -10,28 +10,63 @@
             font-family: 'Times New Roman', Times, serif;
         }
         body {
-            font-family: 'Times New Roman', Times, serif;
+            font-family: Georgia, 'Times New Roman', Times, serif;
             max-width: 700px;
-            margin: 20px auto;
-            padding: 10px;
-            color: #c5eade;
-            height: 100vh;
+            margin: 20px auto 100px auto;
+            padding:10px 10px 100px 10px;;
+            color: #61e5b7;
+            min-width: 100vh;
             background-image: url('https://wallpapers.com/images/featured-small/gato-negro-dc8fituhvsgcsoug.jpg');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
             background-attachment: fixed;
-
+        }
+        ol li {
+            margin-bottom: 10px;
+        }
+        h3 {
+            margin-top: 15px;
+            margin-bottom: 5px;
+            padding-top: 10px;
+            border-top: 2px solid #1a764b;
+            font-size: 1.5em;
         }
         header {
-            border-bottom: 2px solid #1a764b;
+            border-bottom: 2px solid #46dc96;
             padding-bottom: 10px;
             margin-bottom: 20px;
         }
         .volver {
-            color: #8aecea;
+            color: #8bd84b;
             text-decoration: none;
             font-weight: bold;
+        }
+        h1{
+            max-width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 0;
+            letter-spacing: .05em;
+            animation:
+            typing 5s steps(40, end),
+            blink-caret .75s step-end infinite;
+        }
+        h3, h4 {
+            display: inline-block;          /* el ancho se ajusta al texto */
+            max-width: 100%;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 0;
+            letter-spacing: .05em;
+            animation:
+            typing 5s steps(40, end),
+            blink-caret .75s step-end infinite;
+        }
+        /* El typing efecto */
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
         }
     </style>
 </head>

@@ -19,7 +19,7 @@ contenidoEntrada = `
 
     <h4>Ejemplo</h4>
     <p>8x<sup>3</sup> - 27= &#8731;8x<sup>3</sup> - &#8731;27 = (2x - 3)((2x)<sup>2</sup> + (2x)(3) + 3<sup>2</sup>) 
-    = (2x - 3)(4x<sup>2</sup> + 6x + 9)</p>
+    =<strong> (2x - 3)(4x<sup>2</sup> + 6x + 9)</strong></p>
 
     <h4>Comprobación</h4>
     <p>(2x - 3)(4x<sup>2</sup> + 6x + 9) = 8x<sup>3</sup> + 12x<sup>2</sup> + 18x - 12x<sup>2</sup> - 18x - 27= 8x<sup>3</sup> - 27</p>
@@ -43,7 +43,7 @@ contenidoEntrada = `
     <p>x<sup>2</sup> + (m + n)x + mn = (x + m)(x + n)</p>
 
     <h4>Ejemplo</h4>
-    <p>x<sup>2</sup> - 7x + 12 = (x - 3)(x - 4)</p>
+    <p>x<sup>2</sup> - 7x + 12 =<strong> (x - 3)(x - 4)</strong></p>
 
     <h4>Comprobación</h4>
     <p>(x - 3)(x - 4) = x(x) + x(-4) - 3(x) - 3(-4) = x<sup>2</sup> - 4x - 3x + 12 = x<sup>2</sup> - 7x + 12</p>
@@ -100,7 +100,7 @@ contenidoEntrada = `
             </tr>
         </tbody>
     </table>
-    <p>3x<sup>2</sup> + 10x + 8 = (3x + 4)(x + 2)</p>
+    <p>3x<sup>2</sup> + 10x + 8 =<strong> (3x + 4)(x + 2)</strong></p>
 
     <h4>Comprobación</h4>
     <p>(3x + 4)(x + 2) = 3x(x) + 3x(2) + 4(x) + 4(2)= 3x<sup>2</sup> + 6x + 4x + 8= 3x<sup>2</sup> + 10x + 8</p>
@@ -173,7 +173,5 @@ contenidoEntrada = `
         </tbody>
     </table>
 
-
-
-
+    
 </section>`
