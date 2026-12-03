@@ -27,4 +27,11 @@ const publicaciones = [
     fecha: "2026-10-29",
     resumen: "Ecuaciones de Primer Grado y sus algoritmos de resolución"
   },
+  {
+    id: "01m",
+    titulo: "Matriz 1",
+    archivo: "entradas/Matriz1.js",
+    fecha: "2026-10-29",
+    resumen: "Definición, tipos de matrices, suma/resta, multiplicación escalar, multiplicación matricial, Transpuesta, Inversa (2x2)"
+  },
 ];

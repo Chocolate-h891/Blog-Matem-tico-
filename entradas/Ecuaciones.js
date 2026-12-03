@@ -3,7 +3,7 @@ contenidoEntrada = `
     <p>Las ecuaciones de primer grado, también llamadas ecuaciones lineales, 
     son igualdades matemáticas en las que la variable tiene exponente 1</p>
 
-    <h3>Procedimiento general para resolver cualquier ecuación de primer grado.</h3>
+    <h3>Procedimiento general.</h3>
     
     <ol>
         <li>Destruir signos de agrupación: 
