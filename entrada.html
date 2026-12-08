@@ -11,7 +11,7 @@
         }
         body {
             font-family: Georgia, 'Times New Roman', Times, serif;
-            max-width: 700px;
+            max-width: 900px;
             margin: 20px auto 100px auto;
             padding:10px 10px 100px 10px;;
             color: #61e5b7;
@@ -62,6 +62,19 @@
             animation:
             typing 5s steps(40, end),
             blink-caret .75s step-end infinite;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #46dc96; /* Combina con el verde del encabezado */
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: rgba(26, 118, 75, 0.45); /* Resalta la fila de encabezados */
         }
         /* El typing efecto */
         @keyframes typing {
